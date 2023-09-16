@@ -5,7 +5,7 @@ Most businesses with an online presence use an online store and/or platform to c
 According to eMarketer  in 2022, global retail ecommerce sales will surpass $5 trillion for the first time, accounting for more than a fifth of overall retail sales. And by 2025, total spending will exceed $7 trillion, despite slowing growth. 
 
 To fully understand ecommerce, let’s take a look at its history, growth and impact on the business world. We will also discuss some advantages and disadvantages to ecommerce as well as predictions for the future. For more expert insights on the go, check out our biweekly audio series, the Make it Big Podcast, where global thought leaders discuss all things ecommerce — from industry news and trends to growth strategies and success stories.
-How Does Digital Marketing Work?
+[Digital marketing works ](https://zmvortech.com/digital-marketing)
 
 Digital marketing works by utilizing different strategies and tactics to connect with your target audience. Here's a breakdown of how it all comes together:
 
